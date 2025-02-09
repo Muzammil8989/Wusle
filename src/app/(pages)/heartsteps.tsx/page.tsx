@@ -57,7 +57,7 @@ const HeartSteps: React.FC = () => {
   }, []);
 
   const openVideo = (src: string) => {
-    setVideoSrc(`/videos/${src}`);
+    setVideoSrc(`/${src}`);
     setVideoOpen(true);
   };
 
