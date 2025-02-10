@@ -12,7 +12,7 @@ const AnimatedHeart: React.FC = () => {
         alt="Heart Character"
         width={600}
         height={600}
-        className="object-contain drop-shadow-xl  mt-8 md:mt-0 sm:max-w-[400px] md:max-w-[500px] lg:max-w-[600px]"
+        className="object-contain drop-shadow-xl mt-8 md:mt-0 sm:max-w-[400px] md:max-w-[500px] lg:max-w-[600px]"
       />
     </div>
   );
