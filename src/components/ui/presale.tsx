@@ -1,3 +1,4 @@
+// components/PresaleInterface.jsx
 "use client";
 import { useState, useEffect } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -5,9 +6,11 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import Image from "next/image";
-import Usdt from "../../assets/Images/usdt.png"; // Import USDT image
-import Sol from "../../assets/Images/sol.png"; // Import Solana image
-import Wusle from "../../assets/Images//logo.jpeg";
+import Usdt from "../../assets/Images/usdt.png"; // USDT image
+import Sol from "../../assets/Images/sol.png";   // Solana image
+import Wusle from "../../assets/Images/logo.jpeg";
+import { useWallet } from "@solana/wallet-adapter-react";
+import { useWalletModal } from "@solana/wallet-adapter-react-ui";
 
 interface Countdown {
   days: number;
@@ -23,11 +26,22 @@ export default function PresaleInterface() {
     minutes: 51,
     seconds: 56,
   });
-
   const [progress, setProgress] = useState<number>(50);
   const [amount, setAmount] = useState<string>("0");
-  const [selectedCurrency, setSelectedCurrency] = useState<string>("USDT"); // Set default currency
-  const [wusleAmount, setWusleAmount] = useState<number>(0); // WUSLE amount to be calculated
+  const [selectedCurrency, setSelectedCurrency] = useState<string>("USDT");
+  const [wusleAmount, setWusleAmount] = useState<number>(0);
+
+  // Wallet hooks
+  const { connected, disconnect } = useWallet();
+  const { setVisible } = useWalletModal();
+
+  const handleWalletConnect = () => {
+    if (!connected) {
+      setVisible(true);
+    } else {
+      disconnect();
+    }
+  };
 
   // Countdown timer effect
   useEffect(() => {
@@ -40,13 +54,7 @@ export default function PresaleInterface() {
         } else if (prev.hours > 0) {
           return { ...prev, hours: prev.hours - 1, minutes: 59, seconds: 59 };
         } else if (prev.days > 0) {
-          return {
-            ...prev,
-            days: prev.days - 1,
-            hours: 23,
-            minutes: 59,
-            seconds: 59,
-          };
+          return { ...prev, days: prev.days - 1, hours: 23, minutes: 59, seconds: 59 };
         }
         return prev;
       });
@@ -79,10 +87,7 @@ export default function PresaleInterface() {
           {/* Countdown Timer */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 text-center">
             {Object.entries(countdown).map(([key, value]) => (
-              <div
-                key={key}
-                className="bg-white/20 rounded-lg p-4 backdrop-blur-md hover:scale-105 transition-transform duration-200"
-              >
+              <div key={key} className="bg-white/20 rounded-lg p-4 backdrop-blur-md hover:scale-105 transition-transform duration-200">
                 <div className="text-2xl sm:text-4xl font-bold text-white">
                   {value}
                 </div>
@@ -95,10 +100,7 @@ export default function PresaleInterface() {
 
           {/* Progress Bar */}
           <div className="space-y-4">
-            <Progress
-              value={progress}
-              className="h-2 bg-purple-300/50 rounded-full"
-            />
+            <Progress value={progress} className="h-2 bg-purple-300/50 rounded-full" />
             <div className="flex justify-between text-xs sm:text-sm text-purple-200">
               <span>USDT RAISED</span>
               <span>$2,069,177 / $4,110,000</span>
@@ -136,7 +138,7 @@ export default function PresaleInterface() {
               </Button>
             </div>
 
-            {/* Inputs for amount and WUSLE */}
+            {/* Inputs for Amount and WUSLE */}
             <div className="flex items-center space-x-4">
               <div className="flex items-center space-x-2 w-1/2">
                 <Input
@@ -148,9 +150,9 @@ export default function PresaleInterface() {
                 />
                 <span className="text-purple-200 text-xl">
                   {selectedCurrency === "USDT" ? (
-                    <Image src={Usdt} alt="USDT " width={24} height={24} /> // Show USDT Logo
+                    <Image src={Usdt} alt="USDT" width={24} height={24} />
                   ) : selectedCurrency === "SOL" ? (
-                    <Image src={Sol} alt="Sol" width={24} height={24} /> // Show Solana Logo
+                    <Image src={Sol} alt="Solana" width={24} height={24} />
                   ) : null}
                 </span>
               </div>
@@ -158,29 +160,22 @@ export default function PresaleInterface() {
               <div className="flex items-center space-x-2 w-1/2">
                 <Input
                   type="number"
-                  value={wusleAmount.toFixed(4)} // Display up to 4 decimal places
+                  value={wusleAmount.toFixed(4)}
                   disabled
                   className="bg-white/20 border-none text-white placeholder-purple-300 backdrop-blur-md hover:bg-white/30 transition-colors duration-200"
                 />
                 <span className="text-purple-200 text-xl">
-                  <Image
-                    src={Wusle}
-                    alt="WUSLE"
-                    width={50}
-                    height={50}
-                    className="rounded-full "
-                  />
+                  <Image src={Wusle} alt="WUSLE" width={50} height={50} className="rounded-full" />
                 </span>
               </div>
             </div>
 
-            {/* Beating Heart Effect on Button */}
+            {/* Wallet Button */}
             <Button
-              className="w-full bg-gradient-to-r from-purple-600 to-purple-500 text-white shadow-lg rounded-lg 
-                hover:from-purple-700 hover:to-purple-600 transition-all duration-200 
-                animate-[pulse_1.5s_infinite]"
+              onClick={handleWalletConnect}
+              className="w-full bg-gradient-to-r from-purple-600 to-purple-500 text-white shadow-lg rounded-lg hover:from-purple-700 hover:to-purple-600 transition-all duration-200 animate-[pulse_1.5s_infinite]"
             >
-              CONNECT YOUR WALLET
+              {connected ? "DISCONNECT WALLET" : "CONNECT YOUR WALLET"}
             </Button>
           </div>
         </CardContent>

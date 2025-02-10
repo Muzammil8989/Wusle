@@ -1,7 +1,9 @@
+// app/layout.jsx
 import { ThemeProvider } from "@/components/theme-provider";
 import type { Metadata } from "next";
 
 import "./globals.css";
+import ClientProviders from "@/components/ClientProviders";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -10,9 +12,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head />
@@ -23,7 +25,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <ClientProviders>{children}</ClientProviders>
         </ThemeProvider>
       </body>
     </html>

@@ -1,6 +1,9 @@
+// components/Footer.jsx
 "use client";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { useWallet } from "@solana/wallet-adapter-react";
+import { useWalletModal } from "@solana/wallet-adapter-react-ui";
 
 const fadeIn = {
   hidden: { opacity: 0, y: 20 },
@@ -8,6 +11,17 @@ const fadeIn = {
 };
 
 const Footer: React.FC = () => {
+  const { connected, disconnect } = useWallet();
+  const { setVisible } = useWalletModal();
+
+  const handleWalletConnect = () => {
+    if (!connected) {
+      setVisible(true);
+    } else {
+      disconnect();
+    }
+  };
+
   return (
     <footer className="relative text-white p-8 flex flex-col items-center text-center bg-black/80">
       {/* Footer Links */}
@@ -100,19 +114,18 @@ const Footer: React.FC = () => {
         <p>
           Disclaimer: Cryptocurrency may be unregulated in your jurisdiction.
           The value of cryptocurrencies may go down as well as up. Profits may
-          be subject to capital gains or other taxes applicable in your
-          jurisdiction.
+          be subject to capital gains or other taxes applicable in your jurisdiction.
         </p>
         <p className="mt-2">© 2024 WUSLE. All Rights Reserved.</p>
       </motion.div>
 
-      {/* Button */}
-      <motion.div
-        className="relative mt-4 flex justify-center"
-        variants={fadeIn}
-      >
-        <button className="bg-white text-black px-5 py-2 rounded-full hover:bg-gray-300 transition font-medium">
-          Connect Wallet
+      {/* Wallet Button */}
+      <motion.div className="relative mt-4 flex justify-center" variants={fadeIn}>
+        <button
+          onClick={handleWalletConnect}
+          className="bg-white text-black px-5 py-2 rounded-full hover:bg-gray-300 transition font-medium"
+        >
+          {connected ? "DISCONNECT WALLET" : "Connect Wallet"}
         </button>
       </motion.div>
     </footer>

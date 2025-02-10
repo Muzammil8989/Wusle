@@ -3,6 +3,7 @@
 @tailwind components;
 @tailwind utilities;
 
+
 body {
   @apply font-nunito; /* Apply the custom font */
 }
