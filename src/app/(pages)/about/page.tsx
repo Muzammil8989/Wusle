@@ -48,7 +48,7 @@ const AboutPage: React.FC = () => {
       id: 3,
       title: "Why Choose WUSLE?",
       description:
-        "We prioritize integrity, innovation, and inclusivity using cutting-edge blockchain technology to make health improvements engaging and rewarding.",
+        "It is a groundbreaking invention that allows users to generate cryptocurrency through the use of the bracelet. By simply wearing the device, users can harness their heart rate data to mine cryptocurrency effortlessly. This innovative approach not only combines health and technology but also transforms everyday activities into an opportunity for financial gain. With this bracelet, users can engage in a new way of earning that seamlessly integrates into their daily lives.",
       swipeable: true,
     },
     {
