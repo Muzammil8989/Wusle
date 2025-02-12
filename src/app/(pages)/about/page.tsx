@@ -34,7 +34,7 @@ const AboutPage: React.FC = () => {
       id: 1,
       title: "What is WUSLE?",
       description:
-        "WUSLE is an innovative platform that seamlessly integrates health and technology. Our solution rewards users with Heart Coins—a digital currency earned by tracking and improving their heart health.",
+        "WUSLE is an innovative platform that seamlessly integrates health and technology. Our solution rewards users with wusle coins digital currency earned by tracking and improving their heart health.",
       image: AboutHeart1,
     },
     {
