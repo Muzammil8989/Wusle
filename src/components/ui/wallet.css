@@ -1,9 +1,9 @@
-.wallet-button {
-  width: 70%; /* Full width */
+.wallet-adapter-button {
+  width: 100%; /* Full width */
   padding: 12px 20px; /* Comfortable padding */
   font-size: 16px; /* Readable font size */
   font-weight: bold; /* Bold text for emphasis */
-  color: rgb(238, 233, 233) !important;
+  color: rgb(238, 233, 233);
   background: linear-gradient(135deg, #6a11cb, #2575fc); /* Purple gradient */
   border: none; /* Remove default border */
   border-radius: 8px; /* Rounded corners */
@@ -12,13 +12,9 @@
   animation: heartbeat 1.5s infinite ease-in-out; /* Heartbeat effect */
 }
 
-.wallet-button:hover {
+.wallet-adapter-button:hover {
   color: white !important;
-  background: linear-gradient(
-    135deg,
-    #2575fc,
-    #6a11cb
-  ) !important; /* Reverse gradient */
+  background: #aa63da !important; /* Reverse gradient */
   transform: scale(1.05) !important; /* Slight scale effect */
 }
 

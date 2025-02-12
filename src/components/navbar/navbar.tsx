@@ -8,9 +8,7 @@ import Image from "next/image";
 import { FaXTwitter, FaTelegram, FaInstagram } from "react-icons/fa6";
 import Logo from "../../assets/Images/logo.jpeg";
 
-// Wallet hooks
-import { useWallet } from "@solana/wallet-adapter-react";
-import { useWalletModal } from "@solana/wallet-adapter-react-ui";
+import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
 
 const links = [
   { href: "#home", label: "Home" },
@@ -25,18 +23,6 @@ const Navbar: React.FC = () => {
   const half = Math.ceil(links.length / 2);
   const leftLinks = links.slice(0, half);
   const rightLinks = links.slice(half);
-
-  // Wallet connectivity
-  const { connected, disconnect, publicKey } = useWallet();
-  const { setVisible } = useWalletModal();
-
-  const handleWalletConnect = () => {
-    if (!connected) {
-      setVisible(true);
-    } else {
-      disconnect();
-    }
-  };
 
   const handleScroll = (e: React.MouseEvent, id: string) => {
     e.preventDefault();
@@ -60,7 +46,11 @@ const Navbar: React.FC = () => {
 
   const itemVariants = {
     hidden: { opacity: 0, y: -10 },
-    visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120 } },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { type: "spring", stiffness: 120 },
+    },
   };
 
   const updateMobileView = () => {
@@ -155,7 +145,9 @@ const Navbar: React.FC = () => {
                       className="text-2xl font-semibold hover:text-gray-300 transition"
                       onClick={() => setIsOpen(false)}
                       download={
-                        link.href.endsWith(".pdf") ? "whitepaper.pdf" : undefined
+                        link.href.endsWith(".pdf")
+                          ? "whitepaper.pdf"
+                          : undefined
                       }
                     >
                       {link.label}
@@ -261,12 +253,22 @@ const Navbar: React.FC = () => {
       )}
 
       {/* Wallet Button */}
-      <button
-        onClick={handleWalletConnect}
-        className="md:px-6 md:py-4 px-4 py-2 border-2 border-white text-white font-semibold rounded-full shadow-md hover:bg-white hover:text-black transition md:text-3xl text-lg text-nowrap"
-      >
-        {connected ? "DISCONNECT WALLET" : "Connect Wallet"}
-      </button>
+      <WalletMultiButton
+        children="Connect Wallet"
+        className=""
+        style={{
+          width: "100%",
+          fontSize: "25px",
+          fontWeight: "bold",
+          color: "black ",
+          background: "white",
+          border: "none",
+          borderRadius: "50px",
+          cursor: "pointer",
+          transition: "all 0.3s ease-in-out",
+          animation: "heartbeat 1s infinite ease-in-out",
+        }}
+      />
     </div>
   );
 };

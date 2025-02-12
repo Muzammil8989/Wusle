@@ -11,7 +11,7 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 // Import Images
-import AboutHeart1 from "../../../assets/Images/AboutHeart.png";
+import AboutHeart1 from "../../../assets/Images/Doctor.jpeg";
 import AboutHeart2 from "../../../assets/Images/HeartCharacterAbout.png";
 import AboutHeart3 from "../../../assets/Images/watch5.png";
 import AboutHeart3Alt from "../../../assets/Images/watch1.png";
@@ -61,7 +61,7 @@ const AboutPage: React.FC = () => {
   ];
 
   return (
-    <div className="overflow-x-hidden relative min-h-screen py-16 flex flex-col items-center justify-center bg-gradient-to-tr from-gray-700 to-purple-500">
+    <div className="overflow-x-hidden overflow-y-hidden relative min-h-screen py-16 flex flex-col items-center justify-center bg-gradient-to-tr from-gray-700 to-purple-500">
       <Image
         src={AboutBg}
         alt="Background"
@@ -69,7 +69,7 @@ const AboutPage: React.FC = () => {
         className="object-cover opacity-40"
       />
 
-      <div className="relative z-10 container mx-auto px-4 text-center">
+      <div className="relative z-10 container mx-auto px-4 text-center mb-6 ">
         <motion.h1
           initial={{ opacity: 0, y: -50 }}
           animate={{ opacity: 1, y: 0 }}
@@ -108,7 +108,7 @@ const AboutPage: React.FC = () => {
               index % 2 === 0 ? "md:flex-row-reverse" : ""
             }`}
           >
-            <div className="w-full w-3/4 md:w-1/2 flex justify-center relative">
+            <div className="w-full  md:w-1/2 flex justify-center relative">
               {step.swipeable ? (
                 <div className="relative w-full max-w-72 items-center ">
                   <Swiper
@@ -146,7 +146,7 @@ const AboutPage: React.FC = () => {
                 <Image
                   src={step.image ? step.image : AboutHeart1}
                   alt={step.title}
-                  className="object-cover w-full h-auto rounded-lg"
+                  className="  rounded-lg"
                   width={500}
                   height={350}
                 />

@@ -11,7 +11,7 @@ import Sol from "../../assets/Images/sol.png"; // Solana image
 import Wusle from "../../assets/Images/logo.jpeg";
 import { useWallet } from "@solana/wallet-adapter-react";
 import { useWalletModal } from "@solana/wallet-adapter-react-ui";
-import { WalletMultiButton } from "@solana/wallet-adapter-ant-design";
+import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
 import "./wallet.css";
 
 interface Countdown {
@@ -184,7 +184,10 @@ export default function PresaleInterface() {
             {/* Wallet Button */}
 
             <div className="flex justify-center">
-              <WalletMultiButton className="wallet-button" />
+              <WalletMultiButton
+                className="wallet-adapter-button"
+                children="Connect a wallet"
+              />
             </div>
           </div>
         </CardContent>
