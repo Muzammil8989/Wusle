@@ -258,7 +258,7 @@ const Navbar: React.FC = () => {
         className=""
         style={{
           width: "100%",
-          fontSize: "25px",
+
           fontWeight: "bold",
           color: "black ",
           background: "white",
