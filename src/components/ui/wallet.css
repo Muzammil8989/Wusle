@@ -14,12 +14,16 @@
 
 .wallet-button:hover {
   color: white !important;
-  background: linear-gradient(135deg, #2575fc, #6a11cb); /* Reverse gradient */
-  transform: scale(1.05); /* Slight scale effect */
+  background: linear-gradient(
+    135deg,
+    #2575fc,
+    #6a11cb
+  ) !important; /* Reverse gradient */
+  transform: scale(1.05) !important; /* Slight scale effect */
 }
 
 .wallet-button:active {
-  transform: scale(0.98); /* Pressed effect */
+  transform: scale(0.98) !important; /* Pressed effect */
 }
 
 /* Keyframes for heartbeat animation */
