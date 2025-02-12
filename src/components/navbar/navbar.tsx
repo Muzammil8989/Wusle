@@ -254,8 +254,6 @@ const Navbar: React.FC = () => {
 
       {/* Wallet Button */}
       <WalletMultiButton
-        children="Connect Wallet"
-        className=""
         style={{
           fontSize: "16px",
 

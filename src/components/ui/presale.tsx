@@ -184,10 +184,7 @@ export default function PresaleInterface() {
             {/* Wallet Button */}
 
             <div className="flex justify-center">
-              <WalletMultiButton
-                className="wallet-adapter-button"
-                children="Connect a wallet"
-              />
+              <WalletMultiButton className="wallet-adapter-button" />
             </div>
           </div>
         </CardContent>

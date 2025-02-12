@@ -108,7 +108,6 @@ const Footer: React.FC = () => {
         </p>
         <p className="mt-2 mb-3">© 2024 WUSLE. All Rights Reserved.</p>
         <WalletMultiButton
-          children="Connect Wallet"
           className=""
           style={{
             width: "100%",
