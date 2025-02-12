@@ -257,8 +257,8 @@ const Navbar: React.FC = () => {
         children="Connect Wallet"
         className=""
         style={{
-          width: "100%",
           fontSize: "16px",
+
           fontWeight: "bold",
           color: "black ",
           background: "white",
