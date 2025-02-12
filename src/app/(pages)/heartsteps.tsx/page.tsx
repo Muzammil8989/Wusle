@@ -57,7 +57,7 @@ const HeartSteps: React.FC = () => {
   }, []);
 
   const openVideo = (src: string) => {
-    setVideoSrc(`videos/${src}`);
+    setVideoSrc(src);
     setVideoOpen(true);
   };
 
@@ -92,14 +92,14 @@ const HeartSteps: React.FC = () => {
           <Button
             variant="outline"
             className="text-base md:text-2xl py-8 rounded-full bg-transparent text-white font-extrabold mb-4 md:mb-8 tracking-wide drop-shadow-lg uppercase"
-            onClick={() => openVideo("video.mp4")}
+            onClick={() => openVideo("/videos/video.mp4")}
           >
             Watch Desktop Tutorial
           </Button>
           <Button
             variant="outline"
             className="text-base md:text-2xl py-8 rounded-full bg-transparent text-white font-extrabold tracking-wide drop-shadow-lg uppercase"
-            onClick={() => openVideo("video.mp4")}
+            onClick={() => openVideo("/videos/video.mp4")}
           >
             Watch Mobile Tutorial
           </Button>
