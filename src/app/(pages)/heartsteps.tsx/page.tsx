@@ -88,16 +88,16 @@ const HeartSteps: React.FC = () => {
             animate ? "animate__animated animate__backInRight" : ""
           }`}
         >
-          <div className="flex flex-col md:flex-col gap-4">
+          <div className="flex flex-col md:flex-col gap-4 mt-16">
             <button
-              className="text-base md:text-xl py-6 px-4 rounded-full bg-transparent text-white font-extrabold mb-4 md:mb-8 tracking-wide drop-shadow-lg uppercase border-2 border-white hover:bg-purple-500 z-50"
+              className="text-base md:text-xl py-6 px-4 cursor-pointer rounded-full bg-transparent text-white font-extrabold mb-4 md:mb-8 tracking-wide drop-shadow-lg uppercase border-2 border-white hover:bg-purple-500 z-50"
               onClick={() => openVideo("/video.mp4")}
             >
               Watch Desktop Tutorial
             </button>
 
             <button
-              className="text-base md:text-xl py-6 px-4 rounded-full bg-transparent text-white font-extrabold tracking-wide drop-shadow-lg uppercase border-2 border-white hover:bg-purple-500"
+              className="text-base md:text-xl py-6 px-4 cursor-pointer rounded-full bg-transparent text-white font-extrabold tracking-wide drop-shadow-lg uppercase border-2 border-white hover:bg-purple-500"
               onClick={() => openVideo("/video.mp4")}
             >
               Watch Mobile Tutorial
