@@ -108,20 +108,25 @@ const Footer: React.FC = () => {
         </p>
         <p className="mt-2 mb-3">© 2024 WUSLE. All Rights Reserved.</p>
         <WalletMultiButton
-          className=""
           style={{
-            width: "100%",
             fontSize: "16px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
             fontWeight: "bold",
-            color: "black ",
+            color: "black",
             background: "white",
             border: "none",
             borderRadius: "50px",
             cursor: "pointer",
             transition: "all 0.3s ease-in-out",
             animation: "heartbeat 1s infinite ease-in-out",
+            padding: "10px 20px", // Adjust padding for better spacing
+            textAlign: "center",
           }}
-        />
+        >
+          CONNECT WALLET
+        </WalletMultiButton>
       </motion.div>
 
       {/* Wallet Button */}
