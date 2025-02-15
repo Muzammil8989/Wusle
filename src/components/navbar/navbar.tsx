@@ -202,7 +202,7 @@ const Navbar: React.FC = () => {
             )}
           </AnimatePresence>
 
-          <div className="p-2 border-2 border-white rounded-full cursor-pointer ml-12 flex-shrink-0">
+          <div className="p-2 border-2 border-white rounded-full cursor-pointer  flex-shrink-0">
             <Image
               src={Logo}
               alt="Logo"
@@ -219,7 +219,7 @@ const Navbar: React.FC = () => {
                 animate="visible"
                 exit="hidden"
                 variants={menuVariants.right}
-                className="absolute left-44 flex gap-6 text-xl font-semibold"
+                className="absolute left-32 flex gap-6 text-xl font-semibold"
               >
                 {rightLinks.map((link) => (
                   <motion.div key={link.href} variants={itemVariants}>

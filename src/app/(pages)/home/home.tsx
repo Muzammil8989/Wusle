@@ -50,10 +50,7 @@ export default function Home() {
       />
 
       {/* Foreground content */}
-      <div className="overflow-x-hidden relative z-10 flex flex-col items-center justify-center h-full px-4 text-center md:-mt-72 -mt-64 ">
-        <p className="md:text-5xl text-xl  font-black text-white/80 font-nunito  uppercase animate__animated animate__fadeIn mb-6">
-          AIMING FOR #1 ON SOLANA
-        </p>
+      <div className="overflow-x-hidden relative z-10 flex flex-col   h-full px-4 text-center  mt-56 ml-20 ">
         <div className="flex flex-wrap items-center justify-center gap-4  md:mr-12 mr-0">
           <motion.h1
             className="text-4xl  tracking-widest font-black text-white/80 font-nunito md:text-9xl  uppercase animate__animated animate__fadeIn"
@@ -69,9 +66,9 @@ export default function Home() {
           </motion.h1>
         </div>
 
-        <div className="relative -mt-24">
+        {/* <div className="relative -mt-24">
           <AnimatedHeart />
-        </div>
+        </div> */}
       </div>
 
       {/* Zigzag blockchain visualizations */}

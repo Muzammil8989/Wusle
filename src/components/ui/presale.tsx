@@ -79,7 +79,7 @@ export default function PresaleInterface() {
           <p className="text-lg sm:text-xl mt-2 text-purple-200 font-semibold">
             IS NOW LIVE!
           </p>
-          <p className="text-sm mt-4 text-purple-300 font-medium">STAGE 7/11</p>
+          <p className="text-sm mt-4 text-purple-300 font-medium">STAGE 1/10</p>
         </CardHeader>
 
         <CardContent className="space-y-6">
