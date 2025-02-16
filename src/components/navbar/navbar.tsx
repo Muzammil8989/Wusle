@@ -97,12 +97,12 @@ const Navbar: React.FC = () => {
         <div className="flex items-center justify-between w-full">
           <div className="flex items-center gap-2">
             <a
-              href="https://t.me"
+              href="https://twitter.com"
               target="_blank"
               rel="noopener noreferrer"
               className="border-2 border-white rounded-full size-10 order-2 flex items-center justify-center hover:text-black transition"
             >
-              <FaTelegram className="text-white text-xl" />
+              <FaXTwitter className="text-white text-3xl" />
             </a>
             <button
               onClick={() => setIsOpen(!isOpen)}
