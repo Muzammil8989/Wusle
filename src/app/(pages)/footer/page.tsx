@@ -40,11 +40,11 @@ const Footer: React.FC = () => {
               )}
               {title === "DOCS" && (
                 <>
-                  <li>
+                  {/* <li>
                     <a href="#" className="hover:text-white">
                       Whitepaper
                     </a>
-                  </li>
+                  </li> */}
                   <li>
                     <a href="#" className="hover:text-white">
                       Audit
@@ -74,18 +74,19 @@ const Footer: React.FC = () => {
               {title === "SOCIALS" && (
                 <>
                   <li>
-                    <a href="#" className="hover:text-white">
-                      Telegram
+                    <a
+                      href="https://www.instagram.com/wusle_official/"
+                      className="hover:text-white"
+                    >
+                      Instagram
                     </a>
                   </li>
                   <li>
-                    <a href="#" className="hover:text-white">
-                      Twitter
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#" className="hover:text-white">
-                      Medium
+                    <a
+                      href="https://x.com/wusle_official?s=21"
+                      className="hover:text-white"
+                    >
+                      X
                     </a>
                   </li>
                 </>

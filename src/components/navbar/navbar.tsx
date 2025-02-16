@@ -68,23 +68,23 @@ const Navbar: React.FC = () => {
       {/* Social Media Icons */}
       <div className="flex gap-6">
         <a
-          href="https://twitter.com"
+          href="https://x.com/wusle_official?s=21"
           target="_blank"
           rel="noopener noreferrer"
           className="border-2 md:flex hidden border-white rounded-full size-16 items-center justify-center hover:text-black transition"
         >
           <FaXTwitter className="text-white text-3xl" />
         </a>
-        <a
+        {/* <a
           href="https://t.me"
           target="_blank"
           rel="noopener noreferrer"
           className="border-2 border-white rounded-full size-16 md:flex hidden items-center justify-center hover:text-black transition"
         >
           <FaTelegram className="text-white md:text-3xl text-2xl" />
-        </a>
+        </a> */}
         <a
-          href="https://instagram.com"
+          href="https://www.instagram.com/wusle_official/#"
           target="_blank"
           rel="noopener noreferrer"
           className="border-2 md:flex hidden border-white rounded-full size-16 items-center justify-center hover:text-black transition"
