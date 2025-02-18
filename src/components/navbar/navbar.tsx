@@ -14,7 +14,7 @@ const links = [
   { href: "#home", label: "Home" },
   { href: "#about", label: "About" },
   { href: "/whitepaper.pdf", label: "Whitepaper" },
-  { href: "#audit", label: "Audit" },
+  { href: "/Wusle_Audit.pdf", label: "Audit" },
 ];
 
 const Navbar: React.FC = () => {
@@ -144,11 +144,7 @@ const Navbar: React.FC = () => {
                       href={link.href}
                       className="text-2xl font-semibold hover:text-gray-300 transition"
                       onClick={() => setIsOpen(false)}
-                      download={
-                        link.href.endsWith(".pdf")
-                          ? "whitepaper.pdf"
-                          : undefined
-                      }
+                      download={link.href.endsWith(".pdf") ? true : undefined}
                     >
                       {link.label}
                     </Link>
@@ -187,11 +183,7 @@ const Navbar: React.FC = () => {
                       <Link
                         href={link.href}
                         className="text-white hover:text-gray-300 transition"
-                        download={
-                          link.href.endsWith(".pdf")
-                            ? "whitepaper.pdf"
-                            : undefined
-                        }
+                        download={link.href.endsWith(".pdf") ? true : undefined}
                       >
                         {link.label}
                       </Link>
@@ -235,11 +227,7 @@ const Navbar: React.FC = () => {
                       <Link
                         href={link.href}
                         className="text-white hover:text-gray-300 transition"
-                        download={
-                          link.href.endsWith(".pdf")
-                            ? "whitepaper.pdf"
-                            : undefined
-                        }
+                        download={link.href.endsWith(".pdf") ? true : undefined}
                       >
                         {link.label}
                       </Link>

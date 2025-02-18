@@ -46,9 +46,15 @@ const Footer: React.FC = () => {
                     </a>
                   </li> */}
                   <li>
-                    <a href="#" className="hover:text-white">
-                      Audit
-                    </a>
+                    <li>
+                      <a
+                        href="/Wusle_Audit.pdf"
+                        className="hover:text-white"
+                        download
+                      >
+                        Audit
+                      </a>
+                    </li>
                   </li>
                 </>
               )}
