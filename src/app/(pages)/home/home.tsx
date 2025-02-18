@@ -40,7 +40,7 @@ export default function Home() {
   }, [controls]);
 
   return (
-    <div className="absolute md:h-screen h-[140vh] inset-0 overflow-hidden bg-gradient-to-tr from-gray-700 to-purple-500">
+    <div className="absolute md:h-[170vh] h-[140vh] inset-0 overflow-hidden bg-gradient-to-tr from-gray-700 to-purple-500">
       {/* Background Image */}
       <Image
         src={BgLandingImage}
