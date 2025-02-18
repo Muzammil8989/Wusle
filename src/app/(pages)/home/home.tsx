@@ -40,7 +40,7 @@ export default function Home() {
   }, [controls]);
 
   return (
-    <div className="absolute md:h-[170vh] h-[140vh] inset-0 overflow-hidden bg-gradient-to-tr from-gray-700 to-purple-500">
+    <div className="absolute md:h-screen h-[140vh] inset-0 overflow-hidden bg-gradient-to-tr from-gray-700 to-purple-500">
       {/* Background Image */}
       <Image
         src={BgLandingImage}
@@ -50,10 +50,10 @@ export default function Home() {
       />
 
       {/* Foreground content */}
-      <div className="overflow-x-hidden relative z-10 flex flex-col   h-full px-4 text-center  md:mt-28 mt-28 md:mr-4 mr-0">
+      <div className="overflow-x-hidden relative z-10 flex flex-col   h-full px-4 text-center  md:mt-52 mt-24 md:mr-4 mr-0">
         <div className="flex flex-wrap items-center justify-center gap-4  md:mr-12 mr-0">
           <motion.h1
-            className="text-5xl  tracking-widest font-black text-white/80 font-nunito md:text-6xl  uppercase animate__animated animate__fadeIn"
+            className="text-6xl  tracking-widest font-black text-white/80 font-nunito md:text-9xl  uppercase animate__animated animate__fadeIn"
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1 }}
