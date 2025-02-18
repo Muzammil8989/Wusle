@@ -17,12 +17,12 @@ const HeartSteps: React.FC = () => {
     {
       id: 1,
       title: "CONNECT YOUR WALLET",
-      description: "Access ChainHeart's Panel",
+      description: "Access Wusle Panel",
     },
     {
       id: 2,
       title: "SELECT THE AMOUNT",
-      description: "Choose your currency and invest in Love Tokens",
+      description: "Choose your currency and invest in Wusle Tokens",
     },
     {
       id: 3,
