@@ -147,8 +147,8 @@ const AboutPage: React.FC = () => {
                   src={step.image ? step.image : AboutHeart1}
                   alt={step.title}
                   className="  rounded-lg"
-                  width={500}
-                  height={350}
+                  width={400}
+                  height={300}
                 />
               )}
             </div>
