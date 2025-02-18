@@ -17,7 +17,7 @@ export default function Page() {
         <Navbar />
         <Home />
 
-        <div className="absolute w-[90%] md:top-[90%] top-[80%]  left-[48%] transform -translate-x-1/2 -translate-y-1/2 z-20">
+        <div className="absolute w-[90%] md:top-[90%] top-[80%]  md:left-[48%] left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20">
           <PresaleInterface />
         </div>
       </div>
