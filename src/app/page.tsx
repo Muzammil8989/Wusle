@@ -21,7 +21,7 @@ export default function Page() {
           <PresaleInterface />
         </div>
       </div>
-      <div id="about" className="md:mt-52 mt-[11rem] overflow-x-hidden">
+      <div id="about" className="md:mt-52 mt-[14rem] overflow-x-hidden">
         <Marquee />
         <HeartSteps />
         <Marquee />
