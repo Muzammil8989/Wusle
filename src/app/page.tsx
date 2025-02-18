@@ -17,11 +17,11 @@ export default function Page() {
         <Navbar />
         <Home />
 
-        <div className="absolute w-[90%] md:top-[90%] top-[80%]  md:left-[48%] left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20">
+        <div className="absolute w-[90%] top-[80%] md:left-[48%] left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20">
           <PresaleInterface />
         </div>
       </div>
-      <div id="about" className="md:mt-72 mt-[11rem] overflow-x-hidden">
+      <div id="about" className="md:mt-52 mt-[11rem] overflow-x-hidden">
         <Marquee />
         <HeartSteps />
         <Marquee />
