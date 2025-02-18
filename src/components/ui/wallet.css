@@ -19,7 +19,6 @@
 .wallet-adapter-button:hover {
   color: white !important;
   background: #aa63da !important; /* Reverse gradient */
-  transform: scale(1.05) !important; /* Slight scale effect */
 }
 
 .wallet-button:active {
