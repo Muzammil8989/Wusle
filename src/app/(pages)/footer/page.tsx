@@ -66,12 +66,20 @@ const Footer: React.FC = () => {
                     </a>
                   </li>
                   <li>
-                    <a href="#" className="hover:text-white">
+                    <a
+                      href="/Wusle_privacy_policy.pdf"
+                      className="hover:text-white"
+                      download={true}
+                    >
                       Privacy Policy
                     </a>
                   </li>
                   <li>
-                    <a href="#" className="hover:text-white">
+                    <a
+                      href="/Wusle_Terms_and_Condition.pdf"
+                      className="hover:text-white"
+                      download={true}
+                    >
                       Terms of Use
                     </a>
                   </li>
